@@ -1,0 +1,276 @@
+{
+  "all": {
+    "questions": 371,
+    "occurrences": 1966,
+    "unique_triple_source_identities": 1574,
+    "questions_receiving_triples": {
+      "numerator": 362,
+      "denominator": 371,
+      "percentage": 97.57412398921834
+    },
+    "original_parseable_exact_provenance_occurrences": {
+      "numerator": 136,
+      "denominator": 1966,
+      "percentage": 6.917599186164802
+    },
+    "audited_verified_exact_provenance_occurrences": {
+      "numerator": 592,
+      "denominator": 1966,
+      "percentage": 30.111902339776194
+    },
+    "original_reference_clause_match_occurrences": {
+      "numerator": 78,
+      "denominator": 1966,
+      "percentage": 3.967446592065107
+    },
+    "verified_reference_clause_overlap_occurrences": {
+      "numerator": 48,
+      "denominator": 1966,
+      "percentage": 2.441505595116989
+    },
+    "newly_verified_matching_occurrences": {
+      "numerator": 9,
+      "denominator": 1966,
+      "percentage": 0.4577822990844354
+    },
+    "original_matches_not_reverified": {
+      "numerator": 39,
+      "denominator": 1966,
+      "percentage": 1.9837232960325535
+    },
+    "verified_provenance_no_reference_clause_overlap": {
+      "numerator": 544,
+      "denominator": 1966,
+      "percentage": 27.670396744659207
+    },
+    "unresolved_occurrences_unknown_overlap": {
+      "numerator": 1374,
+      "denominator": 1966,
+      "percentage": 69.8880976602238
+    },
+    "original_questions_with_overlap": {
+      "numerator": 49,
+      "denominator": 371,
+      "percentage": 13.20754716981132
+    },
+    "audited_questions_with_verified_reference_clause_overlap": {
+      "numerator": 29,
+      "denominator": 371,
+      "percentage": 7.816711590296496
+    },
+    "questions_with_complete_reference_clause_sets": 371,
+    "original_questions_covering_all_reference_clauses": {
+      "numerator": 47,
+      "denominator": 371,
+      "percentage": 12.668463611859838
+    },
+    "audited_questions_covering_all_reference_clauses": {
+      "numerator": 28,
+      "denominator": 371,
+      "percentage": 7.547169811320755
+    },
+    "occurrence_matching_clause_pairs_separate_count": 48,
+    "audit_status_occurrences": {
+      "ambiguous": 1173,
+      "recovered_exact": 515,
+      "insufficient_evidence": 201,
+      "already_exact": 77
+    },
+    "unique_triples": {
+      "denominator": 1574,
+      "original_parseable_exact_provenance": 96,
+      "original_match_in_at_least_one_delivery": 73,
+      "audited_verified_exact_provenance": 468,
+      "verified_match_in_at_least_one_delivery": 45,
+      "verified_but_no_match_in_any_delivery": 423,
+      "unresolved": 1106,
+      "newly_verified_match_in_at_least_one_delivery": 9
+    },
+    "delivery_count_distribution": {
+      "0": 9,
+      "1": 70,
+      "2": 35,
+      "3": 21,
+      "4": 18,
+      "5": 26,
+      "6": 19,
+      "7": 29,
+      "8": 69,
+      "9": 58,
+      "10": 17
+    },
+    "original_to_audited_category": {
+      "filename_only -> unresolved": 1364,
+      "filename_only -> verified_match": 9,
+      "metadata_match -> verified_match": 39,
+      "parseable_nonmatch -> verified_no_overlap": 56,
+      "filename_only -> verified_no_overlap": 457,
+      "metadata_match -> unresolved": 8,
+      "metadata_match -> verified_no_overlap": 31,
+      "parseable_nonmatch -> unresolved": 2
+    }
+  },
+  "multi-evidence": {
+    "questions": 62,
+    "occurrences": 230,
+    "unique_triple_source_identities": 218,
+    "questions_receiving_triples": {
+      "numerator": 62,
+      "denominator": 62,
+      "percentage": 100.0
+    },
+    "original_parseable_exact_provenance_occurrences": {
+      "numerator": 19,
+      "denominator": 230,
+      "percentage": 8.26086956521739
+    },
+    "audited_verified_exact_provenance_occurrences": {
+      "numerator": 78,
+      "denominator": 230,
+      "percentage": 33.91304347826087
+    },
+    "original_reference_clause_match_occurrences": {
+      "numerator": 16,
+      "denominator": 230,
+      "percentage": 6.956521739130435
+    },
+    "verified_reference_clause_overlap_occurrences": {
+      "numerator": 15,
+      "denominator": 230,
+      "percentage": 6.521739130434782
+    },
+    "newly_verified_matching_occurrences": {
+      "numerator": 3,
+      "denominator": 230,
+      "percentage": 1.3043478260869565
+    },
+    "original_matches_not_reverified": {
+      "numerator": 4,
+      "denominator": 230,
+      "percentage": 1.7391304347826086
+    },
+    "verified_provenance_no_reference_clause_overlap": {
+      "numerator": 63,
+      "denominator": 230,
+      "percentage": 27.391304347826086
+    },
+    "unresolved_occurrences_unknown_overlap": {
+      "numerator": 152,
+      "denominator": 230,
+      "percentage": 66.08695652173913
+    },
+    "original_questions_with_overlap": {
+      "numerator": 9,
+      "denominator": 62,
+      "percentage": 14.516129032258064
+    },
+    "audited_questions_with_verified_reference_clause_overlap": {
+      "numerator": 9,
+      "denominator": 62,
+      "percentage": 14.516129032258064
+    },
+    "questions_with_complete_reference_clause_sets": 62,
+    "original_questions_covering_all_reference_clauses": {
+      "numerator": 8,
+      "denominator": 62,
+      "percentage": 12.903225806451612
+    },
+    "audited_questions_covering_all_reference_clauses": {
+      "numerator": 9,
+      "denominator": 62,
+      "percentage": 14.516129032258064
+    },
+    "occurrence_matching_clause_pairs_separate_count": 15,
+    "audit_status_occurrences": {
+      "ambiguous": 138,
+      "recovered_exact": 63,
+      "already_exact": 15,
+      "insufficient_evidence": 14
+    },
+    "unique_triples": {
+      "denominator": 218,
+      "original_parseable_exact_provenance": 17,
+      "original_match_in_at_least_one_delivery": 16,
+      "audited_verified_exact_provenance": 73,
+      "verified_match_in_at_least_one_delivery": 15,
+      "verified_but_no_match_in_any_delivery": 58,
+      "unresolved": 145,
+      "newly_verified_match_in_at_least_one_delivery": 3
+    },
+    "delivery_count_distribution": {
+      "1": 24,
+      "2": 10,
+      "3": 3,
+      "4": 2,
+      "5": 5,
+      "6": 3,
+      "7": 2,
+      "8": 6,
+      "9": 6,
+      "10": 1
+    },
+    "original_to_audited_category": {
+      "filename_only -> unresolved": 151,
+      "filename_only -> verified_no_overlap": 57,
+      "metadata_match -> verified_match": 12,
+      "filename_only -> verified_match": 3,
+      "parseable_nonmatch -> verified_no_overlap": 3,
+      "metadata_match -> unresolved": 1,
+      "metadata_match -> verified_no_overlap": 3
+    }
+  },
+  "original_parseable_nonmatching_audit": {
+    "occurrences": 58,
+    "unique_identities": 38,
+    "audited_categories": {
+      "verified_no_overlap": 56,
+      "unresolved": 2
+    },
+    "audit_reasons": {
+      "entire_extraction_input_unique_within_confirmed_clause": 38,
+      "exact_input_disambiguates_original_clause_conflict": 18,
+      "repeated_input_in_canonical_document": 2
+    },
+    "counting_rule": "original clause_key parses, but is not in that question's strict gold clause set"
+  },
+  "protocol_id": "45eab8c9a7c8018a76bea6c6a0c17c99264180f1ec67e9b7903fc03187116b12",
+  "condition": "C:t10-h1-g20:matched",
+  "run": 0,
+  "reconciliation_targets": {
+    "test_questions": 371,
+    "multi_evidence_questions": 62,
+    "questions_with_complete_statements": 362,
+    "delivered_occurrences": 1966,
+    "filename_only_occurrences": 1830,
+    "original_exact_clause_matches": 78
+  },
+  "reproduced_baseline": {
+    "test_questions": 371,
+    "multi_evidence_questions": 62,
+    "questions_with_complete_statements": 362,
+    "delivered_occurrences": 1966,
+    "filename_only_occurrences": 1830,
+    "original_exact_clause_matches": 78
+  },
+  "baseline_discrepancies": [],
+  "original_count_label_correction": "78 is original metadata-based matching, not an independently verified source-span count",
+  "unique_mapping_status_counts": {
+    "ambiguous": 938,
+    "insufficient_evidence": 168,
+    "recovered_exact": 423,
+    "already_exact": 45
+  },
+  "unique_mapping_reason_counts": {
+    "repeated_input_in_canonical_document": 176,
+    "extraction_chunk_crosses_or_lacks_exact_clause_boundaries": 734,
+    "table_row_column_header_relation_requires_independent_disambiguation": 134,
+    "entire_extraction_input_unique_within_confirmed_clause": 426,
+    "complete_input_not_found_in_canonical_source": 30,
+    "exact_input_disambiguates_original_clause_conflict": 42,
+    "chunk_not_exactly_located_in_frozen_source": 4,
+    "html_canonical_clause_conflict": 21,
+    "repeated_chunk_without_verified_position": 7
+  },
+  "mapping_sha256": "73d8d2f5d8401b3bbe0ab108b93201dff292b9663cde5986d89689d83334385a",
+  "incomplete_graph_statements": []
+}

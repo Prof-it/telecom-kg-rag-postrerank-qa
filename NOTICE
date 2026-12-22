@@ -8,7 +8,8 @@ This repository references 3GPP Technical Specifications and Technical Reports
 repository and are NOT covered by the licences in LICENSE or LICENSE-DATA.
 Obtain them from the official archive: https://www.3gpp.org/ftp/Specs/archive/
 
-The benchmark annotations in data/benchmark/ (questions, reference answers,
-required facts, rubrics and provenance metadata) are original work of the
-authors. Clause identifiers, version numbers, checksums and archive links refer
-to the 3GPP documents but do not reproduce their text.
+The structural annotations in annotations/ (item, fact and evidence IDs,
+support groups, clause/page/offset identifiers and checksums) are original work
+of the authors. They refer to the 3GPP documents but do not reproduce their
+text. Natural-language questions, reference answers, fact and rubric texts are
+withheld pending a rights review because they can contain specification wording.

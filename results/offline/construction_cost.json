@@ -1,0 +1,52 @@
+{
+  "phases": [
+    {
+      "phase": "extraction",
+      "successful_rows": 4743,
+      "error_rows_without_complete_usage": 2003,
+      "proxy_input_tokens": 3251834,
+      "logged_output_tokens": 5435260,
+      "successful_call_seconds_sum": 43930.19999999998,
+      "assumed_model_not_bound_to_individual_calls": "openai:gpt-6-luna",
+      "conditional_usd": 3.0428134
+    },
+    {
+      "phase": "verification",
+      "successful_rows": 5510,
+      "error_rows_without_complete_usage": 1,
+      "proxy_input_tokens": 3870307,
+      "logged_output_tokens": 1005873,
+      "successful_call_seconds_sum": 23285.30300000003,
+      "assumed_model_not_bound_to_individual_calls": "openai:gpt-6.1-terra",
+      "conditional_usd": 8.899672
+    }
+  ],
+  "conditional_total_usd": 11.9424854,
+  "verified_complete_historical_cost_usd": null,
+  "status": "proxy_input_conditional_reconstruction_not_invoice_or_lower_bound",
+  "missing": [
+    "billing-grade input/cache usage",
+    "call-bound model identity",
+    "failed-attempt charges",
+    "local compute",
+    "embedding/index construction"
+  ],
+  "graph_only_amortisation": [
+    {
+      "lifetime_queries": 1000,
+      "conditional_build_usd_per_1000_queries": 11.9424854
+    },
+    {
+      "lifetime_queries": 10000,
+      "conditional_build_usd_per_1000_queries": 1.1942485400000002
+    },
+    {
+      "lifetime_queries": 100000,
+      "conditional_build_usd_per_1000_queries": 0.11942485400000001
+    },
+    {
+      "lifetime_queries": 1000000,
+      "conditional_build_usd_per_1000_queries": 0.011942485400000001
+    }
+  ]
+}

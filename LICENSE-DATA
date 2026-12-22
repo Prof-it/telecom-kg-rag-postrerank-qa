@@ -2,9 +2,9 @@ Data and Figures License: Creative Commons Attribution 4.0 International (CC BY 
 
 Copyright (c) 2026 Rajabhupati Kuthalingam Sudalai and Dr. Tianxiang Lu
 
-The benchmark annotations in `data/`, the result tables and audits in
-`results/`, and the figures in `paper/figures/` are licensed under the
-Creative Commons Attribution 4.0 International License (CC BY 4.0).
+The structural benchmark annotations in `annotations/`, the numeric results,
+tables and audits in `results/`, and `release_manifest.json` are licensed under
+the Creative Commons Attribution 4.0 International License (CC BY 4.0).
 
 3GPP specification text is not included in this repository and is not covered
 by this license; see NOTICE.

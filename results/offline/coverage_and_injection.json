@@ -1,0 +1,82 @@
+{
+  "corpus_passages": 9416,
+  "extraction_scope_passages": 4743,
+  "accepted_triples": 27006,
+  "passages_with_triples": 4406,
+  "passage_coverage_pct": 46.792693288020395,
+  "accepted_triples_with_resolved_declared_clause": 319,
+  "distinct_reference_passages_all_questions": 1935,
+  "reference_passages_with_triples_all_questions": 1267,
+  "injected_passages": 141,
+  "injected_passages_with_triples": 107,
+  "splits": {
+    "dev": {
+      "questions": 95,
+      "unique_reference_passages": 492,
+      "reference_passages_with_triples": 322,
+      "questions_with_any_graph_covered_reference_passage": 93,
+      "unique_injected_reference_passages": 35,
+      "questions_with_injected_reference_passages": 28,
+      "question_injected_evidence_associations": 35
+    },
+    "test": {
+      "questions": 371,
+      "unique_reference_passages": 1800,
+      "reference_passages_with_triples": 1158,
+      "questions_with_any_graph_covered_reference_passage": 351,
+      "unique_injected_reference_passages": 113,
+      "questions_with_injected_reference_passages": 101,
+      "question_injected_evidence_associations": 116
+    }
+  },
+  "by_specification": [
+    {
+      "specification": "38.104",
+      "corpus_passages": 707,
+      "passages_with_triples": 403,
+      "injected_passages": 61
+    },
+    {
+      "specification": "38.523-1",
+      "corpus_passages": 8678,
+      "passages_with_triples": 3977,
+      "injected_passages": 70
+    },
+    {
+      "specification": "38.799",
+      "corpus_passages": 31,
+      "passages_with_triples": 26,
+      "injected_passages": 10
+    }
+  ],
+  "by_question_type": [
+    {
+      "question_type": "procedure-condition",
+      "questions": 137,
+      "unique_reference_passages": 211,
+      "reference_passages_with_triples": 197,
+      "questions_with_injected_reference_passages": 33
+    },
+    {
+      "question_type": "single-passage",
+      "questions": 125,
+      "unique_reference_passages": 219,
+      "reference_passages_with_triples": 198,
+      "questions_with_injected_reference_passages": 33
+    },
+    {
+      "question_type": "multi-evidence",
+      "questions": 62,
+      "unique_reference_passages": 139,
+      "reference_passages_with_triples": 127,
+      "questions_with_injected_reference_passages": 19
+    },
+    {
+      "question_type": "table-parameter",
+      "questions": 47,
+      "unique_reference_passages": 1379,
+      "reference_passages_with_triples": 773,
+      "questions_with_injected_reference_passages": 16
+    }
+  ]
+}

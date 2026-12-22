@@ -1,0 +1,5 @@
+n,alpha,power,paired_difference_sd,fact_coverage_MDE_pp_noncentral_t,fact_coverage_MDE_pp_normal_approx,fully_correct_discordant_pairs,fully_correct_MDE_pp_fixed_discordance,status,multiplicity
+371,0.05,0.8,0.25108359741733327,3.661546184028112,3.652037471153706,28,4.137566407865663,retrospective_sensitivity_not_observed_power,single_contrast
+371,0.05,0.9,0.25108359741733327,4.2365241240143225,4.225513532731393,28,4.669255996057361,retrospective_sensitivity_not_observed_power,single_contrast
+371,0.004545454545454546,0.8,0.25108359741733327,4.822343514925701,4.796085604948347,28,5.170714899388967,retrospective_sensitivity_not_observed_power,Bonferroni_11_conservative_planning
+371,0.004545454545454546,0.9,0.25108359741733327,5.3989758405170365,5.369561666526032,28,5.634457929877053,retrospective_sensitivity_not_observed_power,Bonferroni_11_conservative_planning

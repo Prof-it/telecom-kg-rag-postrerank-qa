@@ -2,8 +2,9 @@ MIT License
 
 Copyright (c) 2026 Rajabhupati Kuthalingam Sudalai and Dr. Tianxiang Lu
 
-This license applies to the source code in this repository (`scripts/`).
-Benchmark annotations, result tables and figures are licensed separately; see
+This license applies to the source code in this repository (`pipeline/` and
+`analysis/`).
+Annotations and results are licensed separately; see
 LICENSE-DATA. 3GPP material is not covered by this license; see NOTICE.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy

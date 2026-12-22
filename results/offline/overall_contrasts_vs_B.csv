@@ -1,0 +1,13 @@
+question_type,condition_minus_B,n,mean_difference_pp,ci95_low_pp,ci95_high_pp,analysis_status,interval_multiplicity
+all,0:-:-,371,-32.21922731356693,-38.04582210242588,-26.419474393530994,historical_overall,unadjusted_descriptive
+all,A:-:matched,371,0.4492362982929022,-3.9983153638814017,4.92834681042228,historical_overall,unadjusted_descriptive
+all,A:-:overhead,371,6.891284815813117,2.605570530098832,11.329964061096133,historical_overall,unadjusted_descriptive
+all,C:t10-h1-g20:matched,371,-0.33243486073674755,-2.8573674752920035,2.20125786163522,historical_overall,unadjusted_descriptive
+all,C:t10-h1-g20:overhead,371,2.4168912848158133,0.44025157232704404,4.44743935309973,historical_overall,unadjusted_descriptive
+all,C:t5-h2-g20:matched,371,-0.23360287511230907,-2.470799640610961,1.9317160826594788,historical_overall,unadjusted_descriptive
+all,C:t5-h2-g20:overhead,371,0.22461814914645095,-1.6172506738544474,2.0215633423180592,historical_overall,unadjusted_descriptive
+all,D:t10-h1-g20:matched,371,1.8328840970350406,0.37690925426774513,3.396226415094339,historical_overall,unadjusted_descriptive
+all,RAND:t10-h1-g20:matched,371,-1.985624438454627,-4.465633423180593,0.4853998203054775,historical_overall,unadjusted_descriptive
+all,RAND:t10-h1-g20:overhead,371,0.7187780772686434,-0.7637017070979335,2.2012578616352205,historical_overall,unadjusted_descriptive
+all,UNF:t10-h1-g20:matched,371,-2.255166217430369,-4.645777178796046,0.12578616352201255,historical_overall,unadjusted_descriptive
+all,UNF:t10-h1-g20:overhead,371,-0.26954177897574116,-2.246181491464511,1.6172506738544474,historical_overall,unadjusted_descriptive
