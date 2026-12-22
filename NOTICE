@@ -1,0 +1,14 @@
+NOTICE
+
+This repository references 3GPP Technical Specifications and Technical Reports
+(Release 19: 38.104, 38.523-1 and 38.799).
+
+3GPP specifications are copyright of the 3GPP Organizational Partners
+(ARIB, ATIS, CCSA, ETSI, TSDSI, TTA, TTC). They are NOT redistributed in this
+repository and are NOT covered by the licences in LICENSE or LICENSE-DATA.
+Obtain them from the official archive: https://www.3gpp.org/ftp/Specs/archive/
+
+The benchmark annotations in data/benchmark/ (questions, reference answers,
+required facts, rubrics and provenance metadata) are original work of the
+authors. Clause identifiers, version numbers, checksums and archive links refer
+to the 3GPP documents but do not reproduce their text.

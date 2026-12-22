@@ -1,0 +1,23 @@
+Data and Figures License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Rajabhupati Kuthalingam Sudalai and Dr. Tianxiang Lu
+
+The benchmark annotations in `data/`, the result tables and audits in
+`results/`, and the figures in `paper/figures/` are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+3GPP specification text is not included in this repository and is not covered
+by this license; see NOTICE.
+
+You are free to share and adapt this material for any purpose, provided you
+give appropriate credit, provide a link to the license, and indicate if changes
+were made.
+
+Please credit the work as:
+
+  Sudalai, R. K. and Lu, T. (2027). Is Post-Rerank Knowledge-Graph Evidence
+  Worth Its Cost? A Budget-Matched Study on 3GPP Release 19 Question Answering.
+  Submitted to IEEE ICMLCN 2027, Paris, France.
+  https://github.com/Prof-it/telecom-kg-rag-postrerank-qa
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode

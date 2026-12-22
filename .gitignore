@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Secrets
+.env
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Not redistributable or too large: 3GPP text, corpus, indexes, KG, raw logs
+work_benchmark_*/
+**/canonical_sources/
+**/canonical_pdfs/
+*.docx
+*.pdf
+!paper/figures/*.pdf
+passages.jsonl
+*.faiss
+*.index
+*.pkl
+**/kg/
+**/runs/**/log.jsonl
+**/usage/
+*.npy
