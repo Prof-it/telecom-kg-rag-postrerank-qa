@@ -31,3 +31,6 @@ passages.jsonl
 **/runs/**/log.jsonl
 **/usage/
 *.npy
+
+# Grading pages contain question/answer text derived from 3GPP specifications
+*grading*.html

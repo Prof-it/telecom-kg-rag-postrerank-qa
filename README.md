@@ -56,6 +56,28 @@ Original Holm/Wilcoxon contrasts, graph coverage and cache-aware query costs
 are provided as frozen compact tables; raw grading, billing and source recovery
 are **not independently reproducible** from this deliberately restricted package.
 
+## Human validation (judge and triple audit)
+
+```bash
+python analysis/human_validation.py
+```
+
+Recomputes every number of the paper's "Human Validation" subsection from
+`results/human_validation/` (standard library only, about 3 s):
+
+* `answer_key.csv`: blinded answer codes mapped to question, condition, sampling
+  tier, second-rater flag and whether the justification cites graph labels.
+* `grades_first_author.csv`: 240 blinded answers (348 fact judgements) from B and
+  matched C, graded by hand against the fact rubrics.
+* `grades_second_author.csv`: an independent second rating of 30 of these answers.
+* `triple_audit.csv`: 100 delivered triple-source pairs, stratified by provenance
+  category, graded for faithfulness to the source passage and usefulness for the question.
+
+The sample contains all 28 test questions on which the judge's full-correctness
+verdicts for B and C differ, plus 92 random questions (23 per type); estimates are
+weighted back to the 371 test questions. Only IDs and 0/1 grades are released;
+graders' free-text comments are withheld because they can quote specification text.
+
 ## Contents and scope
 
 - `annotations/benchmark_structure.json`: all 466 IDs, question types,
