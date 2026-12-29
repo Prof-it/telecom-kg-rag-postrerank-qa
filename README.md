@@ -78,6 +78,19 @@ verdicts for B and C differ, plus 92 random questions (23 per type); estimates a
 weighted back to the 371 test questions. Only IDs and 0/1 grades are released;
 graders' free-text comments are withheld because they can quote specification text.
 
+## Figures
+
+```bash
+python analysis/make_figures.py --output figures
+```
+
+Draws the paper's two data figures from the released results:
+`quality_cost.pdf` (fact coverage vs. observed generation cost, from
+`results/summary_test-main.csv` and `results/cost_test-main.csv`) and
+`triple_audit.pdf` (the manual triple audit, from
+`results/human_validation/triple_audit.csv`). Fonts are embedded as TrueType,
+as IEEE/EDAS require.
+
 ## Contents and scope
 
 - `annotations/benchmark_structure.json`: all 466 IDs, question types,
